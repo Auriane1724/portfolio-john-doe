@@ -1,0 +1,71 @@
+.active-link {
+  font-weight: 700;
+  text-decoration: underline;
+}
+
+.navbar .nav-link:hover {
+  text-decoration: underline;
+}
+.social-link {
+  color: rgba(255, 255, 255, 0.75);
+  transition: color 0.15s ease;
+}
+
+.social-link:hover {
+  color: #ffffff;
+}
+
+.footer-link {
+  color: rgba(255, 255, 255, 0.75);
+  text-decoration: none;
+  transition: color 0.15s ease, font-weight 0.15s ease;
+}
+
+.footer-link:hover {
+  color: #ffffff;
+  font-weight: 700;
+}
+.hero {
+  min-height: 100vh;
+  background-image: url("../assets/hero-bg.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.hero-overlay {
+  min-height: 100vh;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+}
+.modal-backdrop-custom {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  z-index: 2000;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 640px;
+  background: white;
+  border-radius: 16px;
+  padding: 1.25rem;
+}
+.hover-card {
+  transition: transform 0.15s ease, box-shadow 0.15s ease,
+    background-color 0.15s ease;
+}
+
+.hover-card:hover {
+  background-color: #efefef;
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+.btn-lighten:hover {
+  filter: brightness(1.08);
+}
